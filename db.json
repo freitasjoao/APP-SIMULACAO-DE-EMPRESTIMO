@@ -1,0 +1,22 @@
+{
+  "produtos": [
+    {
+      "id": "806d",
+      "nome": "Empréstimo pessoal",
+      "taxaJurosAnual": 18.01,
+      "prazoMaximo": 24
+    },
+    {
+      "id": "54a9",
+      "nome": "a",
+      "taxaJurosAnual": 1,
+      "prazoMaximo": 1
+    },
+    {
+      "id": "c6b9",
+      "nome": "TESTE",
+      "taxaJurosAnual": 12,
+      "prazoMaximo": 20
+    }
+  ]
+}
